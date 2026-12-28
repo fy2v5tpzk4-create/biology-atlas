@@ -1,0 +1,21 @@
+name: Scientific correction / 科学修订
+description: Report an equation, diagram or terminology concern / 公式、图形或术语问题
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Version, module, model or sample / 版本、模块、模型或样本
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Inputs, units, observed and expected behavior / 输入、单位、实际与预期
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reference, relevant assumptions or worked example / 文献、适用假设或演算
+    validations:
+      required: true

@@ -1,0 +1,34 @@
+name: Bug report / 故障
+description: Reproducible app, offline or save problem / 应用、离线或存档问题
+body:
+  - type: markdown
+    attributes:
+      value: "Use private reporting for security issues. Omit personal data, saves and room codes. 安全问题请私下报告，请勿附个人信息、存档或房间码。"
+  - type: input
+    id: environment
+    attributes:
+      label: Version, browser, OS, input and language / 版本、浏览器、系统、输入方式和语言
+    validations:
+      required: true
+  - type: dropdown
+    id: access
+    attributes:
+      label: Access / 运行方式
+      options:
+        - Offline file / 离线文件
+        - Hosted or cached / 站点或缓存
+        - Source build / 源码
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps from a fresh session / 从空白状态复现
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual result / 预期与实际结果
+    validations:
+      required: true

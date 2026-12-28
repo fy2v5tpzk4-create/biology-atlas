@@ -1,0 +1,19 @@
+name: Feature request / 功能建议
+description: Suggest a learning or accessibility improvement / 学习或无障碍改进
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Learning need and current difficulty / 教学目标和当前困难
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed interaction and success criteria / 操作建议和验收标准
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Touch, languages, offline use and save compatibility / 触屏、双语、离线和存档兼容

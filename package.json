@@ -1,0 +1,38 @@
+{
+  "name": "biology-atlas",
+  "version": "1.0.0-rc.6",
+  "description": "Offline bilingual biology laboratory",
+  "main": "src/core.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.js",
+    "build": "node build.js",
+    "smoke": "node smoke.js",
+    "acceptance": "node acceptance.js && node dissect-smoke.js && node scope-smoke.js && node server/smoke.js && node server/duel.js && node cache-smoke.js",
+    "tutorial": "node tutorial-smoke.js",
+    "blind": "node blind-smoke.js",
+    "observation": "node observation-smoke.js",
+    "check": "node scripts/check.js",
+    "package": "npm run build && npm run check && python3 scripts/package.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "prettier": "^3.10.3"
+  },
+  "dependencies": {
+    "lucide": "^1.92.0",
+    "fflate": "^0.8.4"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  }
+}
